@@ -1,0 +1,134 @@
+/* Reset bawaan browser: Menghilangkan margin dan padding default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Gaya umum halaman: Font, warna latar, dan line-height */
+body {
+  font-family: "Georgia", serif;
+  background-color: #f4f1ea; /* Warna krem seperti kopi */
+  color: #4a3c28; /* Coklat tua untuk teks */
+  line-height: 1.6;
+}
+
+/* Header: Styling untuk bagian atas dengan warna coklat */
+header {
+  background-color: #8b4513; /* Coklat tua */
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+/* Konten utama: Pembungkus dengan lebar maksimal dan padding */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Bagian sambutan: Teks rata tengah dengan margin */
+.welcome {
+  text-align: center;
+  margin: 40px 0;
+}
+.welcome h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+.welcome p {
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Tombol menu: Styling untuk label sebagai tombol dengan hover */
+.menu-button {
+  display: inline-block;
+  margin: 25px auto;
+  padding: 15px 30px;
+  background-color: #d2691e; /* Coklat terang */
+  color: white;
+  border-radius: 6px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.menu-button:hover {
+  background-color: #a0522d; /* Coklat gelap saat hover */
+}
+
+/* Checkbox tersembunyi: Tidak terlihat, dikontrol oleh label */
+#toggle-menu {
+  display: none; /* Tidak terlihat */
+}
+
+/* Daftar menu: Awalnya disembunyikan, muncul dengan animasi */
+.menu-list {
+  display: none; /* Awalnya disembunyikan */
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease; /* Efek muncul lembut */
+}
+.menu-list h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  color: #8b4513;
+}
+
+/* Tampilkan menu saat checkbox dicentang: Selector sibling */
+#toggle-menu:checked ~ .menu-list {
+  display: block;
+}
+
+/* Item menu: Layout flex untuk nama dan harga */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+.menu-item:last-child {
+  border-bottom: none;
+}
+.menu-item .name {
+  font-weight: bold;
+}
+.menu-item .price {
+  color: #d2691e;
+}
+
+/* Animasi lembut: Keyframes untuk fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer: Styling dengan warna coklat dan teks putih */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #8b4513;
+  color: white;
+  margin-top: 40px;
+}

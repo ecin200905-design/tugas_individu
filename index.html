@@ -1,0 +1,85 @@
+<!-- DOCTYPE: Mendeklarasikan dokumen sebagai HTML5 -->
+<!DOCTYPE html>
+<!-- Tag HTML utama dengan bahasa Indonesia -->
+<html lang="id">
+  <!-- Bagian head: Berisi metadata dan link ke CSS -->
+  <head>
+    <!-- Encoding karakter UTF-8 untuk mendukung karakter khusus -->
+    <meta charset="UTF-8" />
+    <!-- Viewport untuk responsivitas di perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Judul halaman yang muncul di tab browser -->
+    <title>Selamat Datang di Kopi Caffe</title>
+    <!-- Link ke file CSS eksternal untuk styling -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Menghubungkan file CSS eksternal -->
+  </head>
+  <!-- Bagian body: Berisi konten utama halaman -->
+  <body>
+    <!-- Bagian header: Judul dan deskripsi kafe -->
+    <header>
+      <h1>Selamat Datang di Kopi Caffe</h1>
+      <p>Tempat terbaik untuk menikmati secangkir kopi berkualitas tinggi</p>
+    </header>
+
+    <!-- Konten utama: Pembungkus untuk semua konten -->
+    <div class="container">
+      <!-- Bagian sambutan: Pengantar kafe dengan tombol menu -->
+      <section class="welcome">
+        <h2>Nikmati Pengalaman Kopi yang Tak Terlupakan</h2>
+        <p>
+          Kami menyajikan berbagai jenis kopi dari biji pilihan, diseduh dengan
+          cinta untuk memberikan rasa yang sempurna. Datanglah dan rasakan
+          kehangatan suasana kafe kami.
+        </p>
+
+        <!-- Tombol menu: Label yang terhubung ke checkbox untuk toggle -->
+        <label for="toggle-menu" class="menu-button">☕ Lihat Menu</label>
+      </section>
+
+      <!-- Checkbox tersembunyi: Mengontrol tampilan menu tanpa JavaScript -->
+      <input type="checkbox" id="toggle-menu" />
+
+      <!-- Daftar menu: Bagian yang muncul/sembunyi berdasarkan checkbox -->
+      <section class="menu-list" id="menu">
+        <h3>Menu Kami</h3>
+
+        <!-- Item menu: Nama dan harga kopi -->
+        <div class="menu-item">
+          <span class="name">Espresso</span>
+          <span class="price">Rp 25.000</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="name">Cappuccino</span>
+          <span class="price">Rp 35.000</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="name">Latte</span>
+          <span class="price">Rp 40.000</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="name">Americano</span>
+          <span class="price">Rp 30.000</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="name">Mocha</span>
+          <span class="price">Rp 45.000</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="name">Cold Brew</span>
+          <span class="price">Rp 50.000</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- Bagian footer: Hak cipta -->
+    <footer>
+      <p>&copy; 2025 Kopi Caffe. Semua hak dilindungi.</p>
+    </footer>
+  </body>
+</html>
